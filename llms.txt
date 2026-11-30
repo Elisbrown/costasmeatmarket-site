@@ -32,13 +32,13 @@
 - [Site search](https://costasmeatmarket.com/search/?q=picanha): Products, recipes, articles and store info. Use https://costasmeatmarket.com/search/?q={query} (or /es/search/, /pt/search/); the per-language index is at https://costasmeatmarket.com/assets/search/en.json (es.json, pt.json).
 - [Sitemap](https://costasmeatmarket.com/sitemap.xml) · [Full AI reference](https://costasmeatmarket.com/llms-full.txt) · [robots.txt](https://costasmeatmarket.com/robots.txt)
 
-Last updated: 2026-11-23
+Last updated: 2026-11-30
 
 ## Featured This Week
 - [Looking for a Meat Market Near Haines City? Here's What You'll Find at Costa's](https://costasmeatmarket.com/blog/meat-market-near-haines-city-fl/)
-- [How to Host a Brazilian Churrasco at Home: The Menu, the Order, the Timeline](https://costasmeatmarket.com/blog/brazilian-churrasco-at-home-menu/)
-- [How to Cook Oxtail: A Fall-Off-the-Bone Braised Oxtail Recipe](https://costasmeatmarket.com/blog/how-to-cook-oxtail-braised-oxtail-recipe/)
-- [Pot Roast: The Best Cut to Buy and an Easy, Fork-Tender Recipe](https://costasmeatmarket.com/blog/pot-roast-best-cut-chuck-roast-recipe/)
+- [Filet Mignon and Whole Beef Tenderloin: How to Order, Trim, Cut and Cook It](https://costasmeatmarket.com/blog/filet-mignon-whole-beef-tenderloin-guide/)
+- [Prime Rib Roast and Tomahawk Steaks: How Much to Order and How to Cook Them](https://costasmeatmarket.com/blog/prime-rib-roast-and-tomahawk-steak-guide/)
+- [Beef Short Ribs 3 Ways: Classic Braised, Grilled Flanken (Tablitas) and Brazilian Costela](https://costasmeatmarket.com/blog/beef-short-ribs-flanken-tablitas-costela-recipes/)
 
 ## Languages
 - [English home](https://costasmeatmarket.com/): Butcher shop and meat market in Davenport, FL.
