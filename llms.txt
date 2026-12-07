@@ -32,13 +32,13 @@
 - [Site search](https://costasmeatmarket.com/search/?q=picanha): Products, recipes, articles and store info. Use https://costasmeatmarket.com/search/?q={query} (or /es/search/, /pt/search/); the per-language index is at https://costasmeatmarket.com/assets/search/en.json (es.json, pt.json).
 - [Sitemap](https://costasmeatmarket.com/sitemap.xml) · [Full AI reference](https://costasmeatmarket.com/llms-full.txt) · [robots.txt](https://costasmeatmarket.com/robots.txt)
 
-Last updated: 2026-11-30
+Last updated: 2026-12-07
 
 ## Featured This Week
 - [Looking for a Meat Market Near Haines City? Here's What You'll Find at Costa's](https://costasmeatmarket.com/blog/meat-market-near-haines-city-fl/)
-- [Filet Mignon and Whole Beef Tenderloin: How to Order, Trim, Cut and Cook It](https://costasmeatmarket.com/blog/filet-mignon-whole-beef-tenderloin-guide/)
-- [Prime Rib Roast and Tomahawk Steaks: How Much to Order and How to Cook Them](https://costasmeatmarket.com/blog/prime-rib-roast-and-tomahawk-steak-guide/)
-- [Beef Short Ribs 3 Ways: Classic Braised, Grilled Flanken (Tablitas) and Brazilian Costela](https://costasmeatmarket.com/blog/beef-short-ribs-flanken-tablitas-costela-recipes/)
+- [How to Grill Linguiça (Brazilian Sausage) So It Stays Juicy](https://costasmeatmarket.com/blog/how-to-grill-linguica-brazilian-sausage/)
+- [Picadinho: How to Make Brazil's Quick Diced Beef Stew](https://costasmeatmarket.com/blog/picadinho-brazilian-beef-stew-recipe/)
+- [Brazilian-Style Grilled Chicken Wings: Drumettes, Flats and a Garlic-Lime Marinade](https://costasmeatmarket.com/blog/brazilian-grilled-chicken-wings-recipe/)
 
 ## Languages
 - [English home](https://costasmeatmarket.com/): Butcher shop and meat market in Davenport, FL.
